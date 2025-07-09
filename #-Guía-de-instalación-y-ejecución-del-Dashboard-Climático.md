@@ -16,8 +16,7 @@ Si estás en Windows, activa el entorno con:
 
 powershell
 Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
-.
-env\Scripts ctivate
+venv\Scripts activate
 
 
 Verás que el terminal ahora comienza con (venv) indicando que el entorno está activo.
