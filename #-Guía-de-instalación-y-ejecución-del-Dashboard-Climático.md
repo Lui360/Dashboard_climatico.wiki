@@ -8,15 +8,13 @@ Esta guía te ayudará a preparar el entorno, descargar los datos y visualizar l
 
 Abre una terminal y ejecuta:
 
-bash
-python -m venv venv
+`python -m venv venv`
 
 
 Si estás en Windows, activa el entorno con:
 
-powershell
-Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
-venv\Scripts activate
+`Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass` y 
+`venv\Scripts activate`
 
 
 Verás que el terminal ahora comienza con (venv) indicando que el entorno está activo.
@@ -27,8 +25,7 @@ Verás que el terminal ahora comienza con (venv) indicando que el entorno está 
 
 Una vez dentro del entorno virtual, instala las librerías necesarias:
 
-bash
-pip install -r requirements.txt
+`pip install -r requirements.txt`
 
 
 ---
@@ -37,8 +34,7 @@ pip install -r requirements.txt
 
 Descarga el archivo CSV desde la API ejecutando:
 
-bash
-python descargar_datos.py
+`python descargar_datos.py`
 
 
 ---
@@ -47,8 +43,7 @@ python descargar_datos.py
 
 Por último, lanza la app con:
 
-bash
-streamlit run app.py
+`streamlit run app.py`
 
 
 Esto abrirá automáticamente una ventana en tu navegador donde podrás visualizar los gráficos generados a partir de los datos descargados.
