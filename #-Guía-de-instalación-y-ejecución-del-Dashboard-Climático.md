@@ -14,7 +14,7 @@ Abre una terminal y ejecuta:
 Si estás en Windows, activa el entorno con:
 
 `Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass` y 
-`venv\Scripts activate`
+`.\venv\Scripts\Activate`
 
 
 Verás que el terminal ahora comienza con (venv) indicando que el entorno está activo.
